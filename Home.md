@@ -19,5 +19,6 @@ CMakeLists.txt
     target_link_libraries( DisplayImage ${OpenCV_LIBS} )
 
 Commands
+
     cmake .
     make
