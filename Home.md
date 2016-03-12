@@ -1,5 +1,9 @@
 ## Linux commands
 
+### Editor
+
+`vim.tiny`
+
 ### Use screen by ssh
     export DISPLAY=:0.0
 
