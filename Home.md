@@ -39,3 +39,7 @@ Commands
 
     cmake .
     make
+
+## OpenCV
+
+### [Basics drawing](http://docs.opencv.org/2.4/doc/tutorials/core/basic_geometric_drawing/basic_geometric_drawing.html)
