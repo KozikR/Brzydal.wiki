@@ -3,6 +3,10 @@ Resolution: 800 px x 480 px
 
 [Link](http://botland.com.pl/wyswietlacze-raspberry-pi-32/4465-ekran-dotykowy-pojemnosciowy-tft-7-800x480px-hdmi-usb-dla-raspberry-pi-2b.html)
 
+## Camera
+
+[OV7670](http://embeddedprogrammer.blogspot.com/2012/07/hacking-ov7670-camera-module-sccb-cheat.html?m=1)
+
 ## Pin configuration
 
 ### Servo 
