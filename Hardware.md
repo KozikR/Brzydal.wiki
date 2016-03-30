@@ -20,6 +20,7 @@ Resolution: 800 px x 480 px
 * Data6: T12 - JC9
 * Data7 U12 - JC10
 
+
 * VSYNC: T14 - JD1
 * HREF: T15 - JD2
 * PCLK: P14 - JD3 
