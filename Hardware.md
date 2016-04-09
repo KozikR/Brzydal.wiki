@@ -11,8 +11,8 @@ Resolution: 800 px x 480 px
 
 ### Servo 
 
-* Servo1: T20 - JB1
-* Servo2: U20 - JB2
+* Servo1: T20 - JB1, servo.1
+* Servo2: U20 - JB2, servo.0
 
 ### Camera
 * Data0: V15 -JC1
