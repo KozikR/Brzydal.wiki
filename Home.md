@@ -48,6 +48,9 @@ Commands
     
     paplay ~/Brzydal/test.wav
 
+Voic 
+   espeak -v en "Hello I am Brzydal" --stdout|paplay
+
 ## OpenCV
 
 ### [Basics drawing](http://docs.opencv.org/2.4/doc/tutorials/core/basic_geometric_drawing/basic_geometric_drawing.html)
