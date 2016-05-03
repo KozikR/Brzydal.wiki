@@ -49,7 +49,8 @@ Commands
     paplay ~/Brzydal/test.wav
 
 Voic 
-   espeak -v en "Hello I am Brzydal" --stdout|paplay
+    espeak -v en "Hello my name is Bhshidall. I am social robot" --stdout|paplay
+
 
 ## OpenCV
 
